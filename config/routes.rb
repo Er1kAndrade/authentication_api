@@ -8,7 +8,7 @@ Rails.application.routes.draw do
   # Register a new user
   post "register" => "auth#create", as: :register
 
-  get "getallusers" => "getallusers#index", as: :get_all_users  
+  get "users" => "users#index", as: :users  
 
   # Login a user
   post "login" => "auth#login", as: :login  
